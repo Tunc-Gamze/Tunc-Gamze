@@ -1,6 +1,6 @@
 ## Merhaba, ben Gamze 👋
 
-**Junior İş Analisti** · Gereksinim ve süreç analizi
+**Junior İş Analisti** · Gereksinim ve süreç analizi · Yapay zekâ destekli uygulama geliştirme
 
 Yönetim Bilişim Sistemleri mezunuyum. Kurye yönetim yazılımında destek uzmanı olarak kullanıcı taleplerini ve iş akışlarını yakından gördüm; kendi e-ticaret markamda pazaryeri operasyonlarını yönettim. Şimdi bu deneyimi iş analistliğine taşıyorum.
 
